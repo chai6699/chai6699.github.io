@@ -1,6 +1,6 @@
 ## Chaithanya Virupaksha
 
-MSc Advanced Computer Science at Newcastle University (Merit, Distinction in dissertation).
+MSc Advanced Computer Science, Newcastle University, graduated December 2026 (Merit, Distinction in dissertation).
 Previously 15 months full-time in Bengaluru delivering machine-learning projects for
 clients, from requirements to handover, after part-time ML and full-stack internships.
 
@@ -8,9 +8,8 @@ I build ML systems and the software around them, and I care about whether they a
 work under conditions the happy path doesn't cover.
 
 **Currently**
-- Looking for machine learning, applied AI and forward deployed engineering roles in the UK
-- UK Graduate visa (applied November 2026), so no sponsorship needed to start
-- Working towards AWS Solutions Architect Associate
+- Graduated December 2026; looking for cloud, DevOps and IT support roles in the UK, Ireland and Europe
+- Applying for the UK Graduate visa (December 2026), so no sponsorship needed to start
 
 **Working with**
 Python · PyTorch · scikit-learn · Pandas · SQL · Java · Spring Boot · React · Docker ·
